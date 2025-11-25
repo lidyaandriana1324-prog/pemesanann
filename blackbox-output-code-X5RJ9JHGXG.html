@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angkupi - Pemesanan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Menu Angkupi</h1>
+    </header>
+
+    <main>
+        <section id="menu" class="menu-grid">
+            <!-- Menu items akan dimuat secara dinamis via JS -->
+        </section>
+
+        <section class="cart-section">
+            <h2>Keranjang</h2>
+            <ul id="cart"></ul>
+            <p>Total: Rp <span id="total">0</span></p>
+            <input id="tableNumber" type="number" min="1" placeholder="Nomor Meja" required>
+            <button id="sendOrderBtn">Kirim Pesanan</button>
+        </section>
+    </main>
+
+    <!-- Firebase Scripts -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+    <!-- Script Utama -->
+    <script src="app.js"></script>
+</body>
+</html>
